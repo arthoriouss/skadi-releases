@@ -6,31 +6,33 @@
     <description>Signed SKADI desktop updates for Windows x64.</description>
     <language>en</language>
     <item>
-      <title>SKADI 1.0.0-beta.25</title>
-      <sparkle:version>59</sparkle:version>
-      <sparkle:shortVersionString>1.0.0-beta.25</sparkle:shortVersionString>
-      <pubDate>Thu, 03 Dec 2026 09:38:17 GMT</pubDate>
+      <title>SKADI 1.0.0-beta.26</title>
+      <sparkle:version>60</sparkle:version>
+      <sparkle:shortVersionString>1.0.0-beta.26</sparkle:shortVersionString>
+      <pubDate>Fri, 04 Dec 2026 10:37:48 GMT</pubDate>
       <description><![CDATA[
 <div style="font-family: Segoe UI, sans-serif; font-size: 13px; line-height: 1.45; color: #202124; padding: 4px 8px;">
-<h1>SKADI 1.0.0-beta.25 — Trakt and MDBList</h1>
+<h1>SKADI 1.0.0-beta.26 — Playback diagnostics</h1>
 <p>Built by the coordinated release factory from one tag: Windows, Linux, LG webOS and the Android TV beta APK on GitHub, the Google Play bundle and the Fire OS APK for Amazon Live App Testing.</p>
 <h2>Main changes</h2>
-<ul><li><strong>Trakt</strong> (desktop, Android TV / Fire OS, webOS), one account per profile:</li><li>sign-in on trakt.tv;</li><li>scrobbling while you watch;</li><li>the Trakt watched history imported into the libraries, after a preview, never unmarking anything;</li><li>the Watchlist kept in step with the Trakt watchlist;</li><li>in Discover, « Ta watchlist Trakt » lists the titles none of your servers has;</li><li>rate movies and shows, with your rating shown on the detail page;</li><li>« Partager mes notes sur Plex » (on by default) copies the rating to your plex.tv account;</li><li>« Activité des amis » also shows the people you follow on Trakt (what they watched and rated).</li><li><strong>Jellyfin and Emby</strong> (desktop, Android TV / Fire OS): the Trakt history import and the watchlist work there too; Trakt titles become server favorites.</li><li><strong>MDBList</strong> (desktop, Android TV / Fire OS, webOS): IMDb, Rotten Tomatoes, Metacritic and other ratings on detail pages. Sign in with a code on desktop and Android TV / Fire OS (desktop also takes an API key); on webOS, with your MDBList API key.</li><li><strong>Fix:</strong> Jellyfin 12 artwork on webOS (the token is now sent the way Jellyfin 12 expects).</li><li>Full details in <code>CHANGELOG.md</code>.</li></ul>
+<ul><li><strong>Playback diagnostics</strong> (Android TV / Fire OS): when playback reports are on, the report sent to Sentry at the end of a session now carries:</li><li>the route to the server: local, remote or Plex relay;</li><li>the bitrate the media declares;</li><li>the network throughput the player measured (average, minimum and Media3&#x27;s estimate).</li></ul>
+<p>They help explain stalls when playing from outside the home network. Only numbers and a fixed route label are sent: no URL, host or title.</p>
+<ul><li><strong>Fix</strong> (desktop): Discover posters and service tiles show the click cursor on hover.</li><li>Full details in <code>CHANGELOG.md</code>.</li></ul>
 <h2>Version and distribution</h2>
-<ul><li>Product version <code>1.0.0-beta.25</code>, build <strong>59</strong>; webOS package version <code>1.0.59</code>.</li><li>Android <code>versionCode</code> <strong>59</strong>, strictly greater than beta.24 (58). Identifier <code>com.skadi.client</code> and release signing unchanged.</li><li><strong>GitHub release</strong> (<code>arthoriouss/skadi-releases</code>):</li><li>Windows installer and portable ZIP;</li><li>Linux <code>.deb</code>, <code>.tar.gz</code>, <code>.rpm</code> and Flatpak;</li><li>webOS IPK;</li><li>Android TV beta APK;</li><li><code>release-index.json</code> and <code>SHA256SUMS.txt</code>.</li></ul>
+<ul><li>Product version <code>1.0.0-beta.26</code>, build <strong>60</strong>; webOS package version <code>1.0.60</code>.</li><li>Android <code>versionCode</code> <strong>60</strong>, strictly greater than beta.25 (59). Identifier <code>com.skadi.client</code> and release signing unchanged.</li><li><strong>GitHub release</strong> (<code>arthoriouss/skadi-releases</code>):</li><li>Windows installer and portable ZIP;</li><li>Linux <code>.deb</code>, <code>.tar.gz</code>, <code>.rpm</code> and Flatpak;</li><li>webOS IPK;</li><li>Android TV beta APK;</li><li><code>release-index.json</code> and <code>SHA256SUMS.txt</code>.</li></ul>
 <p>Windows updates through WinSparkle (<code>appcast.xml</code>).</p>
-<ul><li><strong>Fire OS:</strong> the factory keeps the APK on the Windows runner (<code>_work/skadi-fireos-releases/v1.0.0-beta.25</code>); it is uploaded by hand to Amazon Live App Testing, as a new version of the existing test.</li><li><strong>Google Play (Android TV):</strong> the factory now builds the store AAB (production channel, <code>com.skadi.client</code>) and keeps it on the Windows runner (<code>_work/skadi-play-releases/v1.0.0-beta.25</code>); it is uploaded by hand to the internal testing track. The factory APK is the sideload beta (<code>com.skadi.client.beta</code>).</li><li>The factory jobs now hand their files over on the runners instead of through Actions artifacts.</li></ul>
+<ul><li><strong>Fire OS:</strong> the factory keeps the APK on the Windows runner (<code>_work/skadi-fireos-releases/v1.0.0-beta.26</code>); it is uploaded by hand to Amazon Live App Testing, as a new version of the existing test.</li><li><strong>Google Play (Android TV):</strong> the factory builds the store AAB (production channel, <code>com.skadi.client</code>) and keeps it on the Windows runner (<code>_work/skadi-play-releases/v1.0.0-beta.26</code>); it is uploaded by hand to the internal testing track. The factory APK is the sideload beta (<code>com.skadi.client.beta</code>).</li></ul>
 <h2>Qualification and limits</h2>
-<ul><li>The webOS IPK is the sideload package; LG Content Store submission stays manual.</li><li>The SKADI Trakt application is still in Trakt&#x27;s development mode, so only invited Trakt accounts can sign in for now.</li><li>Trakt does not open its own friends&#x27; feed to other apps: SKADI reads the history and ratings of each person you follow (up to 20). Private profiles are left out.</li><li>Plex friends&#x27; reviews and activity use plex.tv&#x27;s unofficial community API. If plex.tv changes it, the sections hide themselves.</li><li>The Watch Together relay runs on a test domain until the final one is set up.</li></ul>
+<ul><li>The webOS IPK is the sideload package; LG Content Store submission stays manual. webOS only changes version in this release.</li><li>The new playback fields are sent only when playback reports are turned on in the settings.</li><li>The SKADI Trakt application is still in Trakt&#x27;s development mode, so only invited Trakt accounts can sign in for now.</li><li>The Watch Together relay runs on a test domain until the final one is set up.</li></ul>
 </div>
 
       ]]></description>
       <enclosure
-        url="https://github.com/arthoriouss/skadi-releases/releases/download/v1.0.0-beta.25/SKADI-Setup-1.0.0-beta.25-windows-x64.exe"
-        length="85443852"
+        url="https://github.com/arthoriouss/skadi-releases/releases/download/v1.0.0-beta.26/SKADI-Setup-1.0.0-beta.26-windows-x64.exe"
+        length="85439502"
         type="application/octet-stream"
         sparkle:os="windows-x64"
-        sparkle:edSignature="lJ5H/clc3I9huBS2grwA8lVh+olLGkbDkoM3I0INco2fy+38M2fkZWR3O3Ps9Wk5eOdkHDepqtWtBrPhOSkXAA=="
+        sparkle:edSignature="X9aqoPF08/xVjRybtIIiBJfEvfks51yRdJtF36+/XPseAqSKXlb4yiDpElE44zoaWl7epSJ2pp4jYXJf99MeCA=="
         sparkle:installerArguments="/SILENT /SP- /NOICONS /CLOSEAPPLICATIONS /NORESTARTAPPLICATIONS /RELAUNCH=1" />
     </item>
   </channel>
