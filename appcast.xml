@@ -6,33 +6,31 @@
     <description>Signed SKADI desktop updates for Windows x64.</description>
     <language>en</language>
     <item>
-      <title>SKADI 1.0.0-beta.26</title>
-      <sparkle:version>60</sparkle:version>
-      <sparkle:shortVersionString>1.0.0-beta.26</sparkle:shortVersionString>
-      <pubDate>Fri, 04 Dec 2026 10:37:48 GMT</pubDate>
+      <title>SKADI 1.0.0-beta.27</title>
+      <sparkle:version>61</sparkle:version>
+      <sparkle:shortVersionString>1.0.0-beta.27</sparkle:shortVersionString>
+      <pubDate>Mon, 07 Dec 2026 23:23:44 GMT</pubDate>
       <description><![CDATA[
 <div style="font-family: Segoe UI, sans-serif; font-size: 13px; line-height: 1.45; color: #202124; padding: 4px 8px;">
-<h1>SKADI 1.0.0-beta.26 — Playback diagnostics</h1>
+<h1>SKADI 1.0.0-beta.27 — Live TV and Seerr requests</h1>
 <p>Built by the coordinated release factory from one tag: Windows, Linux, LG webOS and the Android TV beta APK on GitHub, the Google Play bundle and the Fire OS APK for Amazon Live App Testing.</p>
 <h2>Main changes</h2>
-<ul><li><strong>Playback diagnostics</strong> (Android TV / Fire OS): when playback reports are on, the report sent to Sentry at the end of a session now carries:</li><li>the route to the server: local, remote or Plex relay;</li><li>the bitrate the media declares;</li><li>the network throughput the player measured (average, minimum and Media3&#x27;s estimate).</li></ul>
-<p>They help explain stalls when playing from outside the home network. Only numbers and a fixed route label are sent: no URL, host or title.</p>
-<ul><li><strong>Fix</strong> (desktop): Discover posters and service tiles show the click cursor on hover.</li><li>Full details in <code>CHANGELOG.md</code>.</li></ul>
+<ul><li><strong>Live TV</strong> (desktop, Android TV / Fire OS) for Plex (DVR tuner), Jellyfin and Emby:</li><li>« TV en direct » page with « En ce moment », an 8-hour guide, favourite channels and a server picker;</li><li>live player: programme, channel, on-air progress and what comes next; channel up/down, a channel list over the picture, number entry and last channel;</li><li>Android TV / Fire OS: the native player shows the desktop live layout (channel panel with logos) and zaps in place;</li><li>pause, rewind (−10 s / +30 s) and back to live, on desktop and on Android TV / Fire OS;</li><li>the stream stays alive while a channel plays (it used to stop after a few minutes);</li><li>recordings: record an airing or a series from the guide, list and cancel them (Plex needs the owner&#x27;s Plex Pass);</li><li>the SKADI admin dashboard shows a live session with its channel and the airing on now.</li><li><strong>Seerr requests</strong> (desktop, Android TV / Fire OS): connect a Seerr server in « Serveur de demandes », request a missing title (or some seasons) from Discover, list your requests in « Mes demandes » and withdraw one still awaiting approval. A Jellyfin Seerr can sign in with Quick Connect on the TV.</li><li><strong>Mark as unwatched</strong> (every client): partially watched titles offer both « Marquer comme vu » and « Marquer comme non vu », which also clears the resume position.</li><li><strong>TV readability</strong> (webOS, Android TV / Fire OS): one type scale on every TV page (badges 18px, secondary lines 20px, body 22px at 1080p); the webOS series page gutter goes from about 9% to 5%.</li><li>Full details in <code>CHANGELOG.md</code>.</li></ul>
 <h2>Version and distribution</h2>
-<ul><li>Product version <code>1.0.0-beta.26</code>, build <strong>60</strong>; webOS package version <code>1.0.60</code>.</li><li>Android <code>versionCode</code> <strong>60</strong>, strictly greater than beta.25 (59). Identifier <code>com.skadi.client</code> and release signing unchanged.</li><li><strong>GitHub release</strong> (<code>arthoriouss/skadi-releases</code>):</li><li>Windows installer and portable ZIP;</li><li>Linux <code>.deb</code>, <code>.tar.gz</code>, <code>.rpm</code> and Flatpak;</li><li>webOS IPK;</li><li>Android TV beta APK;</li><li><code>release-index.json</code> and <code>SHA256SUMS.txt</code>.</li></ul>
+<ul><li>Product version <code>1.0.0-beta.27</code>, build <strong>61</strong>; webOS package version <code>1.0.61</code>.</li><li>Android <code>versionCode</code> <strong>61</strong>, strictly greater than beta.26 (60). Identifier <code>com.skadi.client</code> and release signing unchanged.</li><li><strong>GitHub release</strong> (<code>arthoriouss/skadi-releases</code>):</li><li>Windows installer and portable ZIP;</li><li>Linux <code>.deb</code>, <code>.tar.gz</code>, <code>.rpm</code> and Flatpak;</li><li>webOS IPK;</li><li>Android TV beta APK;</li><li><code>release-index.json</code> and <code>SHA256SUMS.txt</code>.</li></ul>
 <p>Windows updates through WinSparkle (<code>appcast.xml</code>).</p>
-<ul><li><strong>Fire OS:</strong> the factory keeps the APK on the Windows runner (<code>_work/skadi-fireos-releases/v1.0.0-beta.26</code>); it is uploaded by hand to Amazon Live App Testing, as a new version of the existing test.</li><li><strong>Google Play (Android TV):</strong> the factory builds the store AAB (production channel, <code>com.skadi.client</code>) and keeps it on the Windows runner (<code>_work/skadi-play-releases/v1.0.0-beta.26</code>); it is uploaded by hand to the internal testing track. The factory APK is the sideload beta (<code>com.skadi.client.beta</code>).</li></ul>
+<ul><li><strong>Fire OS:</strong> the factory keeps the APK on the Windows runner (<code>_work/skadi-fireos-releases/v1.0.0-beta.27</code>); it is uploaded by hand to Amazon Live App Testing, as a new version of the existing test.</li><li><strong>Google Play (Android TV):</strong> the factory builds the store AAB (production channel, <code>com.skadi.client</code>) and keeps it on the Windows runner (<code>_work/skadi-play-releases/v1.0.0-beta.27</code>); it is uploaded by hand to the internal testing track. The factory APK is the sideload beta (<code>com.skadi.client.beta</code>).</li></ul>
 <h2>Qualification and limits</h2>
-<ul><li>The webOS IPK is the sideload package; LG Content Store submission stays manual. webOS only changes version in this release.</li><li>The new playback fields are sent only when playback reports are turned on in the settings.</li><li>The SKADI Trakt application is still in Trakt&#x27;s development mode, so only invited Trakt accounts can sign in for now.</li><li>The Watch Together relay runs on a test domain until the final one is set up.</li></ul>
+<ul><li>The webOS IPK is the sideload package; LG Content Store submission stays manual.</li><li>Live TV and Seerr are not on webOS yet.</li><li>Plex Live TV needs a DVR tuner on the server; Plex recordings need the owner&#x27;s Plex Pass. Programme titles come from the server&#x27;s guide data as is.</li><li>The SKADI Trakt application is still in Trakt&#x27;s development mode, so only invited Trakt accounts can sign in for now.</li><li>The Watch Together relay runs on a test domain until the final one is set up.</li></ul>
 </div>
 
       ]]></description>
       <enclosure
-        url="https://github.com/arthoriouss/skadi-releases/releases/download/v1.0.0-beta.26/SKADI-Setup-1.0.0-beta.26-windows-x64.exe"
-        length="85439502"
+        url="https://github.com/arthoriouss/skadi-releases/releases/download/v1.0.0-beta.27/SKADI-Setup-1.0.0-beta.27-windows-x64.exe"
+        length="85568346"
         type="application/octet-stream"
         sparkle:os="windows-x64"
-        sparkle:edSignature="X9aqoPF08/xVjRybtIIiBJfEvfks51yRdJtF36+/XPseAqSKXlb4yiDpElE44zoaWl7epSJ2pp4jYXJf99MeCA=="
+        sparkle:edSignature="Sd7Dp8WyMDOrSg25lKn+yVYCBeL6R8CBIv8fCvnrrSEkxDB1Q8EgHqDembLSWh7XvMPoLvI33OHDrh5rOCvUCQ=="
         sparkle:installerArguments="/SILENT /SP- /NOICONS /CLOSEAPPLICATIONS /NORESTARTAPPLICATIONS /RELAUNCH=1" />
     </item>
   </channel>
