@@ -6,31 +6,33 @@
     <description>Signed SKADI desktop updates for Windows x64.</description>
     <language>en</language>
     <item>
-      <title>SKADI 1.0.0-beta.28</title>
-      <sparkle:version>62</sparkle:version>
-      <sparkle:shortVersionString>1.0.0-beta.28</sparkle:shortVersionString>
-      <pubDate>Wed, 16 Dec 2026 11:53:17 GMT</pubDate>
+      <title>SKADI 1.0.0-beta.29</title>
+      <sparkle:version>63</sparkle:version>
+      <sparkle:shortVersionString>1.0.0-beta.29</sparkle:shortVersionString>
+      <pubDate>Mon, 28 Dec 2026 23:25:36 GMT</pubDate>
       <description><![CDATA[
 <div style="font-family: Segoe UI, sans-serif; font-size: 13px; line-height: 1.45; color: #202124; padding: 4px 8px;">
-<h1>SKADI 1.0.0-beta.28 — Fire OS remote playback</h1>
-<p>Built by the coordinated release factory from one tag: Windows, Linux, LG webOS and the Android TV beta APK on GitHub, the Google Play bundle and the Fire OS APK for Amazon Live App Testing.</p>
+<h1>SKADI 1.0.0-beta.29 — Android phones</h1>
+<p>Built by the coordinated release factory from one tag: Windows, Linux, LG webOS and the Android TV and phone beta APKs on GitHub, the Google Play bundle and the Fire OS APK for Amazon Live App Testing.</p>
 <h2>Main changes</h2>
-<ul><li><strong>Direct play under the quality cap</strong> (Android TV / Fire OS, Plex): a capped quality (for example « Qualité à distance » at 12 Mb/s) used to force a full server transcode even when the file already fit under the cap. A file whose bitrate and resolution fit under the selected quality now plays as is; a file above the cap still transcodes (#427).</li><li><strong>Steadier remote playback</strong> (Android TV / Fire OS native player, #427):</li><li>waits for 5 s of media before starting, and 10 s after a rebuffer;</li><li>keeps loading up to two minutes ahead;</li><li>devices with enough memory keep up to 40% of the app heap (at most 256 MB) as media buffer instead of Media3&#x27;s 131 MB default, and the app asks for a large heap;</li><li>Live TV keeps the short buffer so it stays close to live.</li><li>Full details in <code>CHANGELOG.md</code>.</li></ul>
+<p>SKADI now has its own interface for Android phones, with its own download: <code>SKADI-1.0.0-beta.29-android-phone-beta.apk</code> (about 46 MB, Android 7.0 or later).</p>
+<ul><li><strong>Phone interface:</strong> bottom tabs, and pages redesigned for touch: home, movies, shows and episodes, libraries, search, collections, playlists, Discover, Live TV and settings (#429, #430, #434–#437, #440, #442, #445, #448).</li><li><strong>Touch player:</strong> gestures, picture preview while seeking, and a floating window when you leave the app (#431, #432, #439).</li><li><strong>Offline:</strong> downloads keep running in the background, on Wi-Fi only if you want (#433, #438).</li><li><strong>Google Cast:</strong> send a title to a Cast device from the phone (#444). The Amazon build does not include it.</li><li><strong>SKADI features:</strong> « Surprends-moi » and « Watch Together » start from the home page; Collections, Playlists, Watchlist and History are at the top of the Libraries tab (#450).</li><li><strong>Your way:</strong> drag libraries and servers to reorder them, choose the theme, rate titles on Plex, and see the server activity if you are its admin (#443, #446, #447, #449).</li><li>Full details in <code>CHANGELOG.md</code>.</li></ul>
+<p>The TV, desktop and webOS interfaces are otherwise unchanged.</p>
 <h2>Version and distribution</h2>
-<ul><li>Product version <code>1.0.0-beta.28</code>, build <strong>62</strong>; webOS package version <code>1.0.62</code>.</li><li>Android <code>versionCode</code> <strong>62</strong>, strictly greater than beta.27 (61). Identifier <code>com.skadi.client</code> and release signing unchanged.</li><li><strong>GitHub release</strong> (<code>arthoriouss/skadi-releases</code>):</li><li>Windows installer and portable ZIP;</li><li>Linux <code>.deb</code>, <code>.tar.gz</code>, <code>.rpm</code> and Flatpak;</li><li>webOS IPK;</li><li>Android TV beta APK;</li><li><code>release-index.json</code> and <code>SHA256SUMS.txt</code>.</li></ul>
-<p>Windows updates through WinSparkle (<code>appcast.xml</code>).</p>
-<ul><li><strong>Fire OS:</strong> the factory keeps the APK on the Windows runner (<code>_work/skadi-fireos-releases/v1.0.0-beta.28</code>); it is uploaded by hand to Amazon Live App Testing, as a new version of the existing test.</li><li><strong>Google Play (Android TV):</strong> the factory builds the store AAB (production channel, <code>com.skadi.client</code>) and keeps it on the Windows runner (<code>_work/skadi-play-releases/v1.0.0-beta.28</code>); it is uploaded by hand to the internal testing track. The factory APK is the sideload beta (<code>com.skadi.client.beta</code>).</li></ul>
+<ul><li>Product version <code>1.0.0-beta.29</code>, build <strong>63</strong>; webOS package version <code>1.0.63</code>.</li><li>Android <code>versionCode</code> <strong>63</strong>, strictly greater than beta.28 (62). Identifier <code>com.skadi.client</code> and release signing unchanged.</li><li><strong>GitHub release</strong> (<code>arthoriouss/skadi-releases</code>):</li><li>Windows installer and portable ZIP;</li><li>Linux <code>.deb</code>, <code>.tar.gz</code>, <code>.rpm</code> and Flatpak;</li><li>webOS IPK;</li><li>Android phone beta APK (arm64) and Android TV beta APK (every processor), both <code>com.skadi.client.beta</code>;</li><li><code>release-index.json</code> and <code>SHA256SUMS.txt</code>.</li></ul>
+<p>Windows updates through WinSparkle (<code>appcast.xml</code>). Android builds do not update themselves.</p>
+<ul><li><strong>Fire OS:</strong> the factory keeps the APK on the Windows runner (<code>_work/skadi-fireos-releases/v1.0.0-beta.29</code>); it is uploaded by hand to Amazon Live App Testing, as a new version of the existing test.</li><li><strong>Google Play (Android TV):</strong> the factory builds the store AAB (production channel, <code>com.skadi.client</code>) and keeps it on the Windows runner (<code>_work/skadi-play-releases/v1.0.0-beta.29</code>); it is uploaded by hand to the internal testing track.</li></ul>
 <h2>Qualification and limits</h2>
-<ul><li>The remote buffer profile is not yet qualified on a Fire TV Stick (AFTSSS); check memory use on the first remote sessions.</li><li>A 4K Dolby Vision file still needs a server transcode on a 1080p Fire TV Stick; without hardware transcoding on the server it may not start in time.</li><li>The webOS IPK is the sideload package; LG Content Store submission stays manual.</li><li>Live TV and Seerr are not on webOS yet.</li><li>The SKADI Trakt application is still in Trakt&#x27;s development mode, so only invited Trakt accounts can sign in for now.</li><li>The Watch Together relay runs on a test domain until the final one is set up.</li></ul>
+<ul><li>The phone interface was tested on an Android emulator and installed on a Galaxy S25+; other phones are not qualified yet.</li><li>Google Cast was only checked with a simulated receiver, not with a real Cast device.</li><li>The phone app is not on Google Play or the Amazon Appstore yet.</li><li>The remote buffer profile of beta.28 is not yet qualified on a Fire TV Stick (AFTSSS).</li><li>The webOS IPK is the sideload package; LG Content Store submission stays manual.</li><li>Live TV and Seerr are not on webOS yet.</li><li>The SKADI Trakt application is still in Trakt&#x27;s development mode, so only invited Trakt accounts can sign in for now.</li><li>The Watch Together relay runs on a test domain until the final one is set up.</li></ul>
 </div>
 
       ]]></description>
       <enclosure
-        url="https://github.com/arthoriouss/skadi-releases/releases/download/v1.0.0-beta.28/SKADI-Setup-1.0.0-beta.28-windows-x64.exe"
-        length="85571911"
+        url="https://github.com/arthoriouss/skadi-releases/releases/download/v1.0.0-beta.29/SKADI-Setup-1.0.0-beta.29-windows-x64.exe"
+        length="85759838"
         type="application/octet-stream"
         sparkle:os="windows-x64"
-        sparkle:edSignature="x6UcZBS5lF/SuomSnbuL4/IAew70F9wsmen41kWfZpG5xCfIyB5exp8BWuo69BoRwxnZnFpcWbgFSsYzfX7hDQ=="
+        sparkle:edSignature="cgPJZYafkgD3mLYsBaUPtlMvRpOwvQ7J6YJbU2XxtQsFfCWMV+JftxxxHQS0OLmZOpo9t4DDank8pQ4hRsjRCA=="
         sparkle:installerArguments="/SILENT /SP- /NOICONS /CLOSEAPPLICATIONS /NORESTARTAPPLICATIONS /RELAUNCH=1" />
     </item>
   </channel>
