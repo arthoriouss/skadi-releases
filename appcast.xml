@@ -6,31 +6,32 @@
     <description>Signed SKADI desktop updates for Windows x64.</description>
     <language>en</language>
     <item>
-      <title>SKADI 1.0.0-beta.30</title>
-      <sparkle:version>64</sparkle:version>
-      <sparkle:shortVersionString>1.0.0-beta.30</sparkle:shortVersionString>
-      <pubDate>Wed, 30 Dec 2026 15:33:33 GMT</pubDate>
+      <title>SKADI 1.0.0-beta.31</title>
+      <sparkle:version>65</sparkle:version>
+      <sparkle:shortVersionString>1.0.0-beta.31</sparkle:shortVersionString>
+      <pubDate>Wed, 30 Dec 2026 17:25:45 GMT</pubDate>
       <description><![CDATA[
 <div style="font-family: Segoe UI, sans-serif; font-size: 13px; line-height: 1.45; color: #202124; padding: 4px 8px;">
-<h1>SKADI 1.0.0-beta.30 — Calendar, &quot;Play on…&quot; and faster TV apps</h1>
+<h1>SKADI 1.0.0-beta.31 — Network and Windows fixes</h1>
 <p>Built by the coordinated release factory from one tag: Windows, Linux, LG webOS and the Android TV and phone beta APKs on GitHub, the Google Play bundle and the Fire OS APK for Amazon Live App Testing.</p>
+<p>A small update after beta.30, for the errors found in its crash reports (#483).</p>
 <h2>Main changes</h2>
-<ul><li><strong>&quot;Play on…&quot; (Plex):</strong> start a title on your TV from the phone, then use the phone as its remote. The TV can be an Android TV, a Fire TV or an LG running SKADI with the same Plex account (#456, #457, #458).</li><li><strong>Calendar:</strong> the coming and recent episodes of the shows you follow, and the films of your watchlist, on phones, computers and LG (#461, #464, #467, #478). The Home of Android TV, Fire TV and LG gets a « Cette semaine » row (#466, #478).</li><li><strong>Faster TV apps:</strong> panels, menu, Home and libraries need much less drawing on Fire TV and on LG (#468, #469, #472, #477, #480).</li><li><strong>Discover on TV:</strong> full backdrop, title logos and real service logos on Android TV, Fire TV and LG (#470, #479, #480).</li><li><strong>Clearer TV navigation:</strong> calmer side menu and Home on Android TV and Fire TV (#471); easier to read menu, Home, search and library on LG (#476).</li><li><strong>Phones:</strong></li><li>notifications for new episodes and available requests, off by default (#462);</li><li>keep the next episodes of a series on the phone (#459);</li><li>&quot;Continue watching&quot; widget and icon shortcuts (#460);</li><li>redesigned server activity page (#455).</li><li><strong>Recap of the year:</strong> on phones and computers, with an image to share or save (#463, #465).</li><li><strong>Fixes:</strong></li><li>the app follows a network change without a restart (#454);</li><li>Discover shows its error when offline instead of loading forever (#475);</li><li>focus and display defects on LG (#474), including the movie page that shifted sideways in the cast row (#481).</li><li>Full details in <code>CHANGELOG.md</code>.</li></ul>
+<ul><li><strong>Servers that do not answer:</strong> on Windows, Linux, Android and Fire OS, requests waiting for a connection now hear at once that it failed. They used to wait for their full delay, or without end with Jellyfin, and the failure was reported as a crash.</li><li><strong>Computers:</strong> SKADI no longer looks for Google Cast, which only exists on phones. This reported an error when the app opened, without any visible effect.</li><li>LG webOS has no change besides the version number.</li><li>Full details in <code>CHANGELOG.md</code>.</li></ul>
 <h2>Version and distribution</h2>
-<ul><li>Product version <code>1.0.0-beta.30</code>, build <strong>64</strong>; webOS package version <code>1.0.64</code>.</li><li>Android <code>versionCode</code> <strong>64</strong>, strictly greater than beta.29 (63). Identifier <code>com.skadi.client</code> and release signing unchanged.</li><li><strong>GitHub release</strong> (<code>arthoriouss/skadi-releases</code>):</li><li>Windows installer and portable ZIP;</li><li>Linux <code>.deb</code>, <code>.tar.gz</code>, <code>.rpm</code> and Flatpak;</li><li>webOS IPK;</li><li>Android phone beta APK (arm64) and Android TV beta APK (every processor), both <code>com.skadi.client.beta</code>;</li><li><code>release-index.json</code> and <code>SHA256SUMS.txt</code>.</li></ul>
+<ul><li>Product version <code>1.0.0-beta.31</code>, build <strong>65</strong>; webOS package version <code>1.0.65</code>.</li><li>Android <code>versionCode</code> <strong>65</strong>, strictly greater than beta.30 (64). Identifier <code>com.skadi.client</code> and release signing unchanged.</li><li><strong>GitHub release</strong> (<code>arthoriouss/skadi-releases</code>):</li><li>Windows installer and portable ZIP;</li><li>Linux <code>.deb</code>, <code>.tar.gz</code>, <code>.rpm</code> and Flatpak;</li><li>webOS IPK;</li><li>Android phone beta APK (arm64) and Android TV beta APK (every processor), both <code>com.skadi.client.beta</code>;</li><li><code>release-index.json</code> and <code>SHA256SUMS.txt</code>.</li></ul>
 <p>Windows updates through WinSparkle (<code>appcast.xml</code>). Android builds do not update themselves.</p>
-<ul><li><strong>Fire OS:</strong> the factory keeps the APK on the Windows runner (<code>_work/skadi-fireos-releases/v1.0.0-beta.30</code>); it is uploaded by hand to Amazon Live App Testing, as a new version of the existing test.</li><li><strong>Google Play (Android TV):</strong> the factory builds the store AAB (production channel, <code>com.skadi.client</code>) and keeps it on the Windows runner (<code>_work/skadi-play-releases/v1.0.0-beta.30</code>); it is uploaded by hand to the internal testing track.</li></ul>
+<ul><li><strong>Fire OS:</strong> the factory keeps the APK on the Windows runner (<code>_work/skadi-fireos-releases/v1.0.0-beta.31</code>); it is uploaded by hand to Amazon Live App Testing, as a new version of the existing test.</li><li><strong>Google Play (Android TV):</strong> the factory builds the store AAB (production channel, <code>com.skadi.client</code>) and keeps it on the Windows runner (<code>_work/skadi-play-releases/v1.0.0-beta.31</code>); it is uploaded by hand to the internal testing track.</li></ul>
 <h2>Qualification and limits</h2>
-<ul><li>The TV changes were tested on one Fire TV and on an LG C9; Android TV was only tested on an emulator.</li><li>&quot;Play on…&quot; works with Plex titles only.</li><li>The calendar was not tested live with Emby.</li><li>On computers, the calendar and the recap were only checked with automated tests and rendered previews.</li><li>Google Cast was only checked with a simulated receiver, not with a real Cast device.</li><li>The phone app is not on Google Play or the Amazon Appstore yet.</li><li>The webOS IPK is the sideload package; LG Content Store submission stays manual.</li><li>Live TV and Seerr are not on webOS yet.</li><li>The SKADI Trakt application is still in Trakt&#x27;s development mode, so only invited Trakt accounts can sign in for now.</li><li>The Watch Together relay runs on a test domain until the final one is set up.</li></ul>
+<ul><li>The two fixes were checked with automated tests, not on each device.</li><li>Android TV was only tested on an emulator.</li><li>&quot;Play on…&quot; works with Plex titles only.</li><li>The calendar was not tested live with Emby.</li><li>On computers, the calendar and the recap were only checked with automated tests and rendered previews.</li><li>Google Cast was only checked with a simulated receiver, not with a real Cast device.</li><li>The phone app is not on Google Play or the Amazon Appstore yet.</li><li>The webOS IPK is the sideload package; LG Content Store submission stays manual.</li><li>Live TV and Seerr are not on webOS yet.</li><li>The SKADI Trakt application is still in Trakt&#x27;s development mode, so only invited Trakt accounts can sign in for now.</li><li>The Watch Together relay runs on a test domain until the final one is set up.</li></ul>
 </div>
 
       ]]></description>
       <enclosure
-        url="https://github.com/arthoriouss/skadi-releases/releases/download/v1.0.0-beta.30/SKADI-Setup-1.0.0-beta.30-windows-x64.exe"
-        length="85923039"
+        url="https://github.com/arthoriouss/skadi-releases/releases/download/v1.0.0-beta.31/SKADI-Setup-1.0.0-beta.31-windows-x64.exe"
+        length="85920371"
         type="application/octet-stream"
         sparkle:os="windows-x64"
-        sparkle:edSignature="rHTM7EqENcMI4GSDbdK2NSwc81jrNHHLbjvcLVrL6Yr0MUG//3B7YwVkm2Rz+4UNxZ1Sf6y5r1eRzJC38Zj0Cw=="
+        sparkle:edSignature="YPMaFpPgAejItaKRUk04vZyzqLitH/GPYCC++7CR0rrLhUFv9/WU1lIuJmAlv3gJMGkxhFM20X2dE85FlDq0CA=="
         sparkle:installerArguments="/SILENT /SP- /NOICONS /CLOSEAPPLICATIONS /NORESTARTAPPLICATIONS /RELAUNCH=1" />
     </item>
   </channel>
